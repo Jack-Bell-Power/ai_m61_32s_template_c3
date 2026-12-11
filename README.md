@@ -1,8 +1,8 @@
 # C3C Version Requirements
 
-This project uses C3C 0.8.5_1 to compile the C3 source code into a static library (librun.a), which is then linked with the Bouffalo SDK to build the final firmware.
+This project uses C3C 0.8.7 to compile the C3 source code into a static library (librun.a), which is then linked with the Bouffalo SDK to build the final firmware.
 
-Make sure you have C3C 0.8.5_1 installed and properly configured before building the project.
+Make sure you have C3C 0.8.7 installed and properly configured before building the project.
 
 ## ai_m61_32s_template
 
